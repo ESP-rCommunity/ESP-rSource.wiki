@@ -5,7 +5,7 @@ Also, if your Windows user account contains spaces (ex. User: John Smith), MinGW
 ### MinGW Base Install
 
 * The most stable version for ESP-r and Harmonizer applications is mingw-get-inst-20111118
-* Run the installation executable. When you get to the Repository Catalogues window, select "Use pre-packaged repository catalogues"
+* Run the installation executable. When you get to the Repository Catalogues window, select **Use pre-packaged repository catalogues**
 
 ![](https://71135a1e-a-62cb3a1a-s-sites.googlegroups.com/site/sbeswiki/mingw/min1.bmp?attachauth=ANoY7cr0sgUvz_3a52mG8zAqvwru1XbiMcupQS7sj8zzWEzyB6twOM4E-8FPN4LyQ3j0G7wqQbV5q1bJh9k5xFmJGyppharTeRtSVKkhZW6V4gwynWdkkHoPrrCtEHjxK9JNRcFYrfYjiZgbCREMy9rVeTXQYQ7VPkSI08iAhnnSzQ9tl7h7B1fFF6vbDWXB9Box3WEfZ-BBy46U9q_XuDsHEornk9K6dA%3D%3D&attredirects=0)
 
