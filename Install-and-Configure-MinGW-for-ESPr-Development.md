@@ -22,9 +22,9 @@ Also, if your Windows user account contains spaces (ex. User: John Smith), MinGW
 
 ### GTK+ Toolkit
 
-The GTK+ toolkit is required to created the graphical user interface in ESP-r. The project site can be found [here](http://www.gtk.org/), _however_ a legacy version is required. This legacy version is hosted [on this site](https://drive.google.com/file/d/0B4-H3ZvUu1y2SmJVSWZwZTZZT2c/view?usp=sharing). 
+The GTK+ toolkit is required to created the graphical user interface in ESP-r. The project site is located at http://www.gtk.org/, _however_ a legacy version is required. The following documents how to obtain and install the legacy GTK:
 
-* Download the zip folder containing the legacy GTK and extract to C:\ (you should have a C:\GTK folder now)
+* Download the [zip folder](https://drive.google.com/file/d/0B4-H3ZvUu1y2SmJVSWZwZTZZT2c/view?usp=sharing) containing the legacy GTK and extract to C:\ (i.e. you should now have a C:\GTK folder)
 * You will then need to update the PATH environment variable in Windows. To do this, navigate to Start->Control Panel->System->Advanced System->Environment Variables
 
 ![](https://71135a1e-a-62cb3a1a-s-sites.googlegroups.com/site/sbeswiki/mingw/min3.bmp?attachauth=ANoY7crRJLHHq_foaCirQlcTch0z6QDDhMTfm3S4qYXca2VCabXQhEcy_GF37cqYOCJVMpUD_EdUjoyEaPt2xUvL9QdKu3kXz0GYtZQQtT0idHhI9AfjB0IKHqGTXCO_QhK18-dECBH4OWluMyYM9Uh8qg1zDY8W5nHmCPpHVerz3knCTydbDZc0_0fXmznhrr9i8F_CNaXnjb4eVxD2bKoupXKi8FvjWQ%3D%3D&attredirects=0)
@@ -79,9 +79,5 @@ Download the [additional lib files](https://sites.google.com/site/sbeswiki/mingw
 
 The final step is to copy zlib1.dll, libxml2.dll, libxslt.dll and iconv.dll from their respective bin folders to C:\WINDOWS
 
-### Subversion
-
-MinGW does not come pre-installed with Subversion, however it is simple to set up.
-
-* Download [svn-win32-1.7.2.zip](http://sourceforge.net/projects/win32svn/files/1.7.2/svn-win32-1.7.2.zip/download)
-* Open the zip file and copy all the contents of bin folder to C:\MinGW\msys\1.0\bin
+### Git on MinGW
+TODO
