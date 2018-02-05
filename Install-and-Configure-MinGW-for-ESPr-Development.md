@@ -22,12 +22,9 @@ Also, if your Windows user account contains spaces (ex. User: John Smith), MinGW
 
 ### GTK+ Toolkit
 
-The GTK+ toolkit is required to created the graphical user interface in ESP-r. It can be installed for free [here](http://www.gtk.org/).
+The GTK+ toolkit is required to created the graphical user interface in ESP-r. The project site can be found [here](http://www.gtk.org/), _however_ a legacy version is required. This legacy version is hosted [on this site](https://drive.google.com/file/d/0B4-H3ZvUu1y2SmJVSWZwZTZZT2c/view?usp=sharing). 
 
-* At  http://www.gtk.org/, click on the "Download" tab then Windows 32-bit (_Note:_ if you have a 64-bit machine you would probably install the 64-bit Bundle, but experimentation is up to you)
-* Scroll down to the page and download the "all-in-one bundle"
-* Create a new folder at C:\GTK
-* Extract the all-in-one bundle.zip to the new folder created in the above step
+* Download the zip folder containing the legacy GTK and extract to C:\ (you should have a C:\GTK folder now)
 * You will then need to update the PATH environment variable in Windows. To do this, navigate to Start->Control Panel->System->Advanced System->Environment Variables
 
 ![](https://71135a1e-a-62cb3a1a-s-sites.googlegroups.com/site/sbeswiki/mingw/min3.bmp?attachauth=ANoY7crRJLHHq_foaCirQlcTch0z6QDDhMTfm3S4qYXca2VCabXQhEcy_GF37cqYOCJVMpUD_EdUjoyEaPt2xUvL9QdKu3kXz0GYtZQQtT0idHhI9AfjB0IKHqGTXCO_QhK18-dECBH4OWluMyYM9Uh8qg1zDY8W5nHmCPpHVerz3knCTydbDZc0_0fXmznhrr9i8F_CNaXnjb4eVxD2bKoupXKi8FvjWQ%3D%3D&attredirects=0)
