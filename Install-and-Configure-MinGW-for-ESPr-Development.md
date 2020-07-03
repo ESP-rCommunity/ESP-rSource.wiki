@@ -44,7 +44,7 @@ The GTK+ toolkit is required to created the graphical user interface in ESP-r. T
 
 * Under "System Variables" click "New"
 * The new variable name is **PKG_CONFIG_PATH**
-* The variable value is **C:\GTK\lib\pkgconfig;C:\Esru\esp-r\bin;C:\GTK\bin;C\MinGW\bin**
+* The variable value is **C:\GTK\lib\pkgconfig;C:\Esru\esp-r\bin;C:\GTK\bin;C\MinGW\bin;**
 
 * Now it's time to test MinGW and GTK+
 * Launch the MinGW shell. This should be at  Start->Programs->MinGW->MinGW Shell (It would be useful to create a desktop shortcut. Do this by right-clicking on "MinGW Shell" and click on "create shortcut" Then click and drag the new shortcut from the menu to the desktop and rename it accordingly)
