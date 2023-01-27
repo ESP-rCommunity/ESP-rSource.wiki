@@ -9,7 +9,7 @@ The following will need to be pre-installed:
 ## Quick Start
 1. Download the `Dockerfile` from the ESP-r repository
 2. Open Powershell and navigate to the directory where `Dockerfile` was saved
-3. Issue the following command: `docker build -t "espr:Dockerfile" .`(The period at the end needs to be there). This will create an image of an Ubuntu OS with all dependencies needed to compile and run ESP-r
+3. Issue the following command: `docker build -t espr .`(The period at the end needs to be there). This will create an image of an Ubuntu OS with all dependencies needed to compile and run ESP-r
 4. Once the image is done building use the following command to create a new virtual environment from the image you just created: `docker run -it espr /bin/bash`. In Docker parlance this virtual environment is called a "container", and is built from the "image" which is essentially a template of a system configuration.
 5. You now have terminal access to the virtual machine. Go to the home directory (`cd home`) and clone a copy of the ESP-r source code: `git clone https://github.com/ESP-rCommunity/ESP-rSource`
 6. Navigate into the cloned repository (`cd ESP-rSource`) and use the following command to compile the command-line interface version of ESP-r: `sudo bash Install -d /usr/esru/devel/ --no_training --noX --gcc4 --silent`
