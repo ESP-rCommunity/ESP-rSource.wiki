@@ -1,4 +1,6 @@
-The Data Display Debugger (ddd) is a useful tool for developing and testing code in ESP-r. This can be set up in Linux or the Docker container relatively easily. For the Docker container the X11 server will have to be running and the container will have to be configured per the instructions in the [**Running the Graphical Interface**](https://github.com/ESP-rCommunity/ESP-rSource/wiki/Docker-Set-up#running-the-graphical-interface) section. The steps are as follows (for Ubuntu or the Docker container):
+The Data Display Debugger (ddd) is a useful tool for developing and testing code in ESP-r. This can be set up in Linux or the Docker container relatively easily. For the Docker container the X11 server will have to be running and the container will have to be configured per the instructions in the [**Running the Graphical Interface**](https://github.com/ESP-rCommunity/ESP-rSource/wiki/Docker-Set-up#running-the-graphical-interface) section.
+
+The steps for installing and running the debugger with ESP-r are as follows (for Ubuntu or the Docker container):
 1. Within the container or in a bash terminal type the command `apt-get update`
 2. Then type the command `apt-get install -y gdb ddd`
 3. Compile ESP-r with debugging symbols: `./Install -d /usr/esru/devel/ --no_training --extra-debug --gcc4 --silent`
