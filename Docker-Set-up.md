@@ -28,9 +28,9 @@ To use the graphical interface VcXsrv Windows X Server needs to be installed and
 Start a new container or re-connect to an existing one. Then use the following steps:
 1. Open "CMD" on Windows and run the command `ipconfig`.
 2. Copy the `IPv4 Address`. There may be a few so you have have to try them all until it works.
-3. In the container command line type `export DISPLAY=<IP_ADDRESS>:0.0` where `<IP_ADDRESS>`
+3. In the container command line type `export DISPLAY=<IP_ADDRESS>:0.0` where `<IP_ADDRESS>` is the `IPv4 Address` from step 3.
 4. Try launching `prj`.
-      * You will need to have compiled ESP-r with the X11 libraries first. One way is `sudo Install -d /usr/esru/devel/ --xml --no_training --gcc4 --silent`
+      * You will need to have compiled ESP-r with the X11 libraries first. One way is `./Install -d /usr/esru/devel/ --xml --no_training --gcc4 --silent`
       * `prj` can then be launched by `/usr/esru/devel/bin/prj`
 5. If it doesn't work try a different IP address and run the command in Step 3 again.
 6. To avoid having to run the `export` command every time it can be added to the `.bashrc` file:
