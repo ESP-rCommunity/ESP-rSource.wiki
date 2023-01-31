@@ -12,7 +12,9 @@ The following will need to be pre-installed:
 3. Issue the following command: `docker build -t espr .`(The period at the end needs to be there). This will create an image of an Ubuntu OS with all dependencies needed to compile and run ESP-r
 4. Once the image is done building use the following command to create a new virtual environment from the image you just created: `docker run -it espr /bin/bash`. In Docker parlance this virtual environment is called a "container", and is built from the "image" which is essentially a template of a system configuration.
 5. You now have terminal access to the virtual machine. Go to the home directory (`cd home`) and clone a copy of the ESP-r source code: `git clone https://github.com/ESP-rCommunity/ESP-rSource`
-6. Navigate into the cloned repository (`cd ESP-rSource`) and use the following command to compile the command-line interface version of ESP-r: `sudo bash Install -d /usr/esru/devel/ --no_training --noX --gcc4 --silent`
+6. Navigate into the cloned repository (`cd ESP-rSource`) and use the following commands to compile the command-line interface version of ESP-r: 
+    * `chmod u+x Install` (This gives you permission to execute the `Install` bash script)
+    * `./Install -d /usr/esru/devel/ --no_training --noX --gcc4 --silent`
 7. Once compiling is complete test that the install has worked: `/usr/esru/devel/bin/prj`
 8. To exit out of the container simply type `exit`
 9. To re-access the container there are a couple steps. First we need the "name" of the container. You can either retrieve this from the Docker Desktop application or the command line. From Powershell type `docker container ls -a`. This will list all the containers currently on your local machine along with their statuses, what image they were built from, their names and IDs. Copy the container ID of the container you want to access. It the status is listed as `Exited` it'll have to be restarted using the following command: `docker restart <CONTAINER_ID>`. Once it's restarted use the command to access the terminal into the container: `docker exec -it <CONTAINER_ID> /bin/bash`
