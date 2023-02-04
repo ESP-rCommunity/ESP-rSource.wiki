@@ -7,7 +7,7 @@ The following will need to be pre-installed:
 * [VcXsrv Windows X Server](https://sourceforge.net/projects/vcxsrv/). This is the X11 window server. Make sure to check 'Fonts' at install. If only the command line interface is going to be used installation of this can be skipped
 
 ## Quick Start
-1. Download the `Dockerfile` from the ESP-r repository
+1. Download the [Dockerfile](https://raw.githubusercontent.com/ESP-rCommunity/ESP-rSource/master/Dockerfile) from the ESP-r repository
 2. Open Powershell and navigate to the directory where `Dockerfile` was saved
 3. Issue the following command: `docker build -t espr .`(The period at the end needs to be there). This will create an image of an Ubuntu OS with all dependencies needed to compile and run ESP-r
 4. Once the image is done building use the following command to create a new virtual environment from the image you just created: `docker run -it espr /bin/bash`. In Docker parlance this virtual environment is called a "container", and is built from the "image" which is essentially a template of a system configuration.
